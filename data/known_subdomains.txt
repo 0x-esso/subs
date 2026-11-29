@@ -175,6 +175,7 @@ analytics.digitalocean.com
 analyticss.digitalocean.com
 anchor.digitalocean.com
 angstrom.digitalocean.com
+api-ric1.digitalocean.com
 api.cloud.digitalocean.com
 api.digitalocean.com
 apporio-1.digitalocean.com
