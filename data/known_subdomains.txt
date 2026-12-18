@@ -227,6 +227,7 @@ blocked-ns1.digitalocean.com
 blocked-ns2.digitalocean.com
 blocked-ns3.digitalocean.com
 blog.digitalocean.com
+blog.hacktoberfest.digitalocean.com
 bloge.digitalocean.com
 blr1.internal.digitalocean.com
 blr1.sonar.digitalocean.com
@@ -413,6 +414,7 @@ dns3.digitalocean.com
 dns3o.digitalocean.com
 dns4.digitalocean.com
 dnscheck.digitalocean.com
+dobs.csi.digitalocean.com
 docr.mcp.digitalocean.com
 docs.digitalocean.com
 docs.mcp.digitalocean.com
@@ -551,6 +553,7 @@ godigital.digitalocean.com
 goe.digitalocean.com
 gradient-ai.mcp.digitalocean.com
 gradient-sdk.digitalocean.com
+gradient.digitalocean.com
 gradientai-sdk.digitalocean.com
 grafana.internal.digitalocean.com
 greyhost.digitalocean.com
@@ -897,6 +900,7 @@ ns02g.digitalocean.com
 ns03.digitalocean.com
 ns03q.digitalocean.com
 ns0m.digitalocean.com
+ns1-3.digitalocean.com
 ns1.box.digitalocean.com
 ns1.digitalocean.com
 ns1.dns1.digitalocean.com
@@ -1487,6 +1491,7 @@ speedtest-sfo3.digitalocean.com
 speedtest-sfo3s.digitalocean.com
 speedtest-sgp1.digitalocean.com
 speedtest-sgp1a.digitalocean.com
+speedtest-syd1.digitalocean.com
 speedtest-tor1.digitalocean.com
 speedtest-tor1s.digitalocean.com
 spf.digitalocean.com
@@ -1558,6 +1563,7 @@ trest.digitalocean.com
 tresto.digitalocean.com
 try.digitalocean.com
 trya.digitalocean.com
+tryit.digitalocean.com
 tsunami.digitalocean.com
 tue.digitalocean.com
 tzjvyzwxyo81brpa2xvienqph6gfl7j4uiecfkmh.digitalocean.com
@@ -1628,6 +1634,7 @@ vps404.digitalocean.com
 vpsu.digitalocean.com
 vpsz.digitalocean.com
 vpszu.digitalocean.com
+w.digitalocean.com
 wanguard-ams2.digitalocean.com
 wanguard-ams3.digitalocean.com
 wanguard-blr1.digitalocean.com
@@ -1651,6 +1658,7 @@ willtest.digitalocean.com
 wns3.digitalocean.com
 writers.digitalocean.com
 wtfawwth.digitalocean.com
+ww.digitalocean.com
 ww1.anchor.digitalocean.com
 www.220-atlasfelp.digitalocean.com
 www.220-ct04.digitalocean.com
@@ -1756,6 +1764,7 @@ www.prod-codd-admin.syd1.internal.digitalocean.com
 www.prod-codd-admin.tor1.internal.digitalocean.com
 www.prod-codd-region-nyc-admin.internal.digitalocean.com
 www.registry.digitalocean.com
+www.s2r1.internal.digitalocean.com
 www.sonar.digitalocean.com
 www.sonarsunset.digitalocean.com
 www.speedtest-ams2.digitalocean.com
@@ -1832,3 +1841,4 @@ zifo.digitalocean.com
 zoofy-api-prod.digitalocean.com
 zoom--api-prod.digitalocean.com
 zoom--api-prodw.digitalocean.com
+zpanel.digitalocean.com
